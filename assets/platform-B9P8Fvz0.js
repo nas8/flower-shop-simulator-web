@@ -1,0 +1,1 @@
+function e(e,t=10,n=3){let r=[...e].sort((e,t)=>e.rank-t.rank),i=r.findIndex(e=>e.isPlayer);return r.filter((e,r)=>r<t||i>=0&&Math.abs(r-i)<=n)}export{e as t};
